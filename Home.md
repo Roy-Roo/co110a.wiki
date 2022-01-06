@@ -2,8 +2,8 @@
 
 > nand2tetris 作業 : 
 
-   * [Week1](https://github.com/Roy-Roo/co110a/tree/master/01#readme)
-   * [Week2](https://github.com/Roy-Roo/co110a/tree/master/01#readme)
+   * [Week1](https://github.com/Roy-Roo/co110a/tree/master/01#week2-hw)
+   * [Week2](https://github.com/Roy-Roo/co110a/tree/master/01#week2-hw)
    * [Week3](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
    * [Week4](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
    * [Week5](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
