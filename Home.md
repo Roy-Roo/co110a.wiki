@@ -1,6 +1,8 @@
-# nand2tetris 作業 : 
+# 計算機結構 : 
 
-> [Week1](https://github.com/Roy-Roo/co110a/tree/master/01#readme) : 
+> nand2tetris 作業 : 
+
+   * [Week1](https://github.com/Roy-Roo/co110a/tree/master/01#readme)
 > [Week2](https://github.com/Roy-Roo/co110a/tree/master/01#readme) : 
 > [Week3](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
 > [Week4](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
