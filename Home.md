@@ -4,13 +4,13 @@
 
    * [Week1](https://github.com/Roy-Roo/co110a/blob/master/01/README.md#week1-hw)
    * [Week2](https://github.com/Roy-Roo/co110a/blob/master/01/README2.md#week2-hw)
-   * [Week3](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week4](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week5](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week6](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week7](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week8](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
-   * [Week9](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
+   * [Week3](https://github.com/Roy-Roo/co110a/blob/master/02/README3.md#week3-hw) 
+   * [Week4](https://github.com/Roy-Roo/co110a/blob/master/02/README4.md#week4-hw) 
+   * [Week5](https://github.com/Roy-Roo/co110a/blob/master/03/a/README5.md#week5-hw) 
+   * [Week6](https://github.com/Roy-Roo/co110a/blob/master/03/b/README6.md#week6-hw) 
+   * [Week7](https://github.com/Roy-Roo/co110a/blob/master/04/README7.md#week7-hw) 
+   * [Week8](https://github.com/Roy-Roo/co110a/blob/master/05/README8.md#week8-hw) 
+   * [Week9](https://github.com/Roy-Roo/co110a/blob/master/05/README9.md#week9-hw) 
 
 > 補充教材學習報告 : 
 
