@@ -1,1 +1,1 @@
-Welcome to the co110a wiki!
+[Week1](https://github.com/Roy-Roo/co110a/tree/master/01#readme) 
