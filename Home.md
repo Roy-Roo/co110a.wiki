@@ -14,6 +14,8 @@
 
 > 補充教材學習報告 : 
 
+   * [Week9](https://github.com/Roy-Roo/co110a/blob/master/05/README9.md#week9-hw)
+
 > 平時小作業 : 
 
    * [課堂習題 請證明 ALU 中的一條等式](https://user-images.githubusercontent.com/79677973/137248042-0c1a5dfb-e1c1-47d0-a003-48e4b9fd8bed.jpg) 
