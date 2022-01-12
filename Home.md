@@ -12,7 +12,7 @@
    * [Week8](https://github.com/Roy-Roo/co110a/blob/master/05/README8.md#week8-hw) 
    * [Week9](https://github.com/Roy-Roo/co110a/blob/master/05/README9.md#week9-hw)
 
->> 以上作業電路圖繪製皆複製(https://github.com/stereomp3),week1~week3程式碼照老師上課所講寫出的，week
+>> 以上作業電路圖繪製皆複製[魏仲彥](https://github.com/stereomp3),week1~week3程式碼照老師上課所講寫出的，week
 
 > 補充教材學習報告 : 
 
